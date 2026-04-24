@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Versace — Aurore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-body">
+
+<header class="navbar">
+    <div class="logo">
+        <div class="circle"></div>
+        <div class="logo-text">
+            <h2>AURORE</h2>
+            <p>Maison de Parfum</p>
+        </div>
+    </div>
+    <nav>
+        <div class="brand-menu">
+            <a href="#" onclick="toggleBrands(event)">Brand ▾</a>
+            <div class="brand-dropdown" id="brandDropdown">
+                <a href="valentino.html">Valentino</a>
+                <a href="versace.html">Versace</a>
+                <a href="dior.html">Dior</a>
+                <a href="chanel.html">Chanel</a>
+                <a href="burberry.html">Burberry</a>
+            </div>
+        </div>
+        <a href="promotii.html">Promoții</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <button class="cart" id="cartBtn">Coș (<span id="cartCount">0</span>)</button>
+</header>
+
+<a href="index.html" class="back-btn">← Înapoi</a>
+
+<div class="products-section">
+    <h1>Versace</h1>
+    <div class="grid">
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/versace_1.webp" alt="Dylan Turquoise"/>
+            </div>
+            <div class="name">VERSACE Pour Femme Dylan Turquoise</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">2 530 lei</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/versace_2.jpg" alt="Bright Crystal Absolu"/>
+            </div>
+            <div class="name">VERSACE Bright Crystal Absolu</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">2 860 lei</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/versace_3.avif" alt="Man Eau Fraiche"/>
+            </div>
+            <div class="name">VERSACE Man Eau Fraiche</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">1 566 lei</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/versace_4.jpg" alt="Eros Energy"/>
+            </div>
+            <div class="name">VERSACE Eros Energy</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">2 640 lei</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/versace_5.avif" alt="Eros Pour Femme"/>
+            </div>
+            <div class="name">VERSACE Eros Pour Femme</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">2 116 lei</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/versace_6.jpg" alt="L'Homme"/>
+            </div>
+            <div class="name">VERSACE L'Homme</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">1 661 lei</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chanel — Aurore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-body">
+
+<header class="navbar">
+    <div class="logo">
+        <div class="circle"></div>
+        <div class="logo-text">
+            <h2>AURORE</h2>
+            <p>Maison de Parfum</p>
+        </div>
+    </div>
+    <nav>
+        <div class="brand-menu">
+            <a href="#" onclick="toggleBrands(event)">Brand ▾</a>
+            <div class="brand-dropdown" id="brandDropdown">
+                <a href="valentino.html">Valentino</a>
+                <a href="versace.html">Versace</a>
+                <a href="dior.html">Dior</a>
+                <a href="chanel.html">Chanel</a>
+                <a href="burberry.html">Burberry</a>
+            </div>
+        </div>
+        <a href="promotii.html">Promoții</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <button class="cart" id="cartBtn">Coș (<span id="cartCount">0</span>)</button>
+</header>
+
+<a href="index.html" class="back-btn">← Înapoi</a>
+
+<div class="products-section">
+    <h1>Chanel</h1>
+    <div class="grid">
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/Chanel_1.jpg" alt="Chanel Gabrielle"/>
+            </div>
+            <div class="name">Chanel Gabrielle</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">3919 lei</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/Chanel_2.jpg" alt="Chanel Coco Mademoiselle"/>
+            </div>
+            <div class="name">Chanel Coco Mademoiselle</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">3400 lei</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/Chanel_3.jpg" alt="Chanel Chance Eau Tendre"/>
+            </div>
+            <div class="name">Chanel Chance Eau Tendre</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">3881 lei</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/Chanel_4.jpg" alt="Chanel Chance Eau Fraiche"/>
+            </div>
+            <div class="name">Chanel Chance Eau Fraiche</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">3208 lei</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/Chanel_5.jpg" alt="Chanel Eau Splendide"/>
+            </div>
+            <div class="name">Chanel Eau Splendide</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">4095 lei</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/Chanel_6.jpg" alt="Chanel Coco"/>
+            </div>
+            <div class="name">Chanel Coco</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">3019 lei</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -3,70 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AURORE - Maison de Parfum</title>
+    <title>Aurore — Maison de Parfum</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond&family=Jost&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <div class="canvas">
-        <div class="main-card">
-            
-            <header>
-                <div class="logo">
-                    <div class="dot"></div>
-                    <div class="logo-text">
-                        <h1>AURORE</h1>
-                        <span>Maison de Parfum</span>
-                    </div>
-                </div>
-
-                <nav>
-                    <div class="nav-item" id="brand-link">
-                        Brand
-                        <ul class="dropdown" id="brand-menu">
-                            <li>• Valentino</li>
-                            <li>• Chanel</li>
-                            <li>• Dior</li>
-                            <li>• Yves Saint Laurent</li>
-                            <li>• Versace</li>
-                            <li>• Dolce & Gabbana</li>
-                            <li>• Hugo Boss</li>
-                            <li>• Burberry</li>
-                        </ul>
-                    </div>
-                    <div class="nav-item" id="cat-link">
-                        Categorii
-                        <ul class="dropdown" id="cat-menu">
-                            <li>• Parfumuri femei</li>
-                            <li>• Parfumuri barbati</li>
-                            <li>• Parfumuri pentru copii</li>
-                        </ul>
-                    </div>
-                    <div class="nav-item">Cadouri</div>
-                    <div class="nav-item">Contact</div>
-                </nav>
-
-                <div class="cart-btn">Cos(0)</div>
-            </header>
-
-            <section class="hero">
-                <div class="hero-content">
-                    <div class="accent-line"></div>
-                    <h2 class="title-light">Colecție exclusivă 2026</h2>
-                    <h2 class="title-gold">Arta parfumului <br> de lux</h2>
-                    <p class="description">
-                        Fiecare parfum este o poveste olfactivă creată de maeștri, 
-                        ingrediente unice, flacoane de colecție.
-                    </p>
-                </div>
-                <div class="hero-image">
-                    <img src="Imagini/DiorCampaign-front.webp" alt="Aurore Collection">
-                </div>
-            </section>
-
+<header class="navbar">
+    <div class="logo">
+        <div class="circle"></div>
+        <div class="logo-text">
+            <h2>AURORE</h2>
+            <p>Maison de Parfum</p>
         </div>
     </div>
 
-    <script src="script.js"></script>
+    <nav>
+        <div class="brand-menu">
+            <a href="#" id="brandBtn">Brand ▾</a>
+
+            <div class="brand-dropdown" id="brandDropdown">
+                <a href="valentino.html">Valentino</a>
+                <a href="versace.html">Versace</a>
+                <a href="dior.html">Dior</a>
+                <a href="chanel.html">Chanel</a>
+                <a href="burberry.html">Burberry</a>
+            </div>
+        </div>
+
+        <a href="promotii.html">Promoții</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <button class="cart">
+        Coș (<span id="cartCount">0</span>)
+    </button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-left">
+        <span class="label">Colecție exclusivă 2026</span>
+        <h1 class="hero-title">
+            Arta<br><em>parfumului</em><br>de lux
+        </h1>
+        <p class="hero-sub">Fiecare picătură — o poveste unică</p>
+
+        <button class="cta-btn" onclick="handleCTA()">
+            Descoperă colecția
+        </button>
+    </div>
+
+    <div class="hero-right">
+        <div class="image-wrap">
+            <img src="../Imagini/DiorCampaign-front.webp" alt="hero">
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+
 </body>
 </html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Aurore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+    <div class="logo">
+        <div class="circle"></div>
+        <div class="logo-text">
+            <h2>AURORE</h2>
+            <p>Maison de Parfum</p>
+        </div>
+    </div>
+    <nav>
+        <div class="brand-menu">
+            <a href="#" onclick="toggleBrands(event)">Brand ▾</a>
+            <div class="brand-dropdown" id="brandDropdown">
+                <a href="valentino.html">Valentino</a>
+                <a href="versace.html">Versace</a>
+                <a href="dior.html">Dior</a>
+                <a href="chanel.html">Chanel</a>
+                <a href="burberry.html">Burberry</a>
+            </div>
+        </div>
+        <a href="promotii.html">Promoții</a>
+        <a href="contacts.html">Contact</a>
+    </nav>
+    <button class="cart" id="cartBtn">Coș (<span id="cartCount">0</span>)</button>
+</header>
+
+<div class="contact-section">
+    <div class="divider-line"></div>
+    <div class="contact-hero">
+        <h1>Lumea Aurore te așteaptă</h1>
+        <p>Fiecare parfum este o poveste olfactivă creată de maeștri, ingrediente unice, flacoane de colecție.</p>
+        <div class="contact-buttons">
+            <button class="btn-black" onclick="comandaAcum()">Comanda acum</button>
+            <button class="btn-black" onclick="consultantaGratuita()">Consultanta gratuita</button>
+        </div>
+    </div>
+    <div class="contact-footer">
+        <div class="contact-footer-col">
+            <span class="cf-label">Email</span>
+            <span class="cf-value">contact@aurore.md</span>
+        </div>
+        <div class="contact-footer-col">
+            <span class="cf-label">Telefon</span>
+            <span class="cf-value">0721 888 999</span>
+        </div>
+        <div class="contact-footer-col">
+            <span class="cf-label">Showroom</span>
+            <span class="cf-value">Chisinau, str.Nicolaie Costin 63</span>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
