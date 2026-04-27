@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurore - Înregistrare Premium</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <header class="navbar">
+    <div class="logo">
+        <div class="circle"></div>
+        <div class="logo-text">
+            <h2><a href="index.html">AURORE</a></h2>
+            <p>Maison de Parfum</p>
+        </div>
+    </div>
+
+    <nav>
+        <div class="brand-menu">
+            <a href="#" id="brandBtn">Brand ▾</a>
+
+            <div class="brand-dropdown" id="brandDropdown">
+                <a href="valentino.html">Valentino</a>
+                <a href="versace.html">Versace</a>
+                <a href="dior.html">Dior</a>
+                <a href="chanel.html">Chanel</a>
+                <a href="burberry.html">Burberry</a>
+            </div>
+        </div>
+
+        <a href="promotii.html">Promoții</a>
+        <a href="contact.html">Contact</a>
+         <a href="login.html">Login</a>
+    </nav>
+
+    <button class="cart">
+        Coș (<span id="cartCount">0</span>)
+    </button>
+</header>
+    <main class="page-center">
+        <div class="content-wrapper">
+            <div class="image-container">
+                <img src="../Imagini/femeii_7.webp" alt="Aurore Maison de Parfum">
+            </div>
+
+            <div class="form-container">
+                <div class="registration-card">
+                    <h1 class="serif-title">Înregistrare</h1>
+                    <div class="gold-line"></div>
+
+                    <form id="registrationForm">
+                        <div class="input-row">
+                            <div class="input-box">
+                                <i class="far fa-user"></i>
+                                <input type="text" id="nume" placeholder="Nume" required>
+                            </div>
+                            <div class="input-box">
+                                <i class="far fa-user"></i>
+                                <input type="text" id="prenume" placeholder="Prenume" required>
+                            </div>
+                        </div>
+
+                        <div class="input-box full-width">
+                            <i class="far fa-envelope"></i>
+                            <input type="email" id="userEmail" placeholder="Email" required>
+                        </div>
+
+                        <div class="input-row">
+                            <div class="input-box">
+                                <i class="fas fa-phone-alt"></i>
+                                <input type="tel" id="userPhone" placeholder="Telefon (0xxxxxxx)" pattern="0[0-9]{8}" required>
+                            </div>
+                            <div class="input-box">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" placeholder="Confirmare parolă" required>
+                            </div>
+                        </div>
+
+                        <div class="input-row">
+                            <div class="input-box">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" id="parola" placeholder="Parolă" required>
+                            </div>
+                            <div class="input-box no-border">
+                                <i class="far fa-eye"></i>
+                            </div>
+                        </div>
+
+                        <button type="button" id="saveJsonBtn" class="black-pill-btn">
+                            ÎNREGISTREAZĂ-TE
+                        </button>
+                    </form>
+
+                    <div class="footer-text">
+                        <span>Ai deja cont?</span>
+                        <a href="login.html" class="gold-link">Login</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        document.getElementById('saveJsonBtn').addEventListener('click', function() {
+            const data = {
+                nume: document.getElementById('nume').value,
+                email: document.getElementById('userEmail').value,
+                timestamp: new Date().toLocaleString()
+            };
+            const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+            const a = document.createElement("a");
+            a.href = URL.createObjectURL(blob);
+            a.download = "utilizator.json";
+            a.click();
+        });
+    </script>
+
+</body>
+</html>

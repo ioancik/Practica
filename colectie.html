@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentino — Aurore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-body">
+
+<header class="navbar">
+    <div class="logo">
+        <div class="circle"></div>
+        <div class="logo-text">
+             <h2><a href="index.html">AURORE</a></h2>
+            <p>Maison de Parfum</p>
+        </div>
+    </div>
+    <nav>
+        <div class="brand-menu">
+            <a href="#" onclick="toggleBrands(event)">Brand ▾</a>
+            <div class="brand-dropdown" id="brandDropdown">
+                <a href="valentino.html">Valentino</a>
+                <a href="versace.html">Versace</a>
+                <a href="dior.html">Dior</a>
+                <a href="chanel.html">Chanel</a>
+                <a href="burberry.html">Burberry</a>
+            </div>
+        </div>
+        <a href="promotii.html">Promoții</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+    </nav>
+    <button class="cart" id="cartBtn">Coș (<span id="cartCount">0</span>)</button>
+</header>
+
+<a href="index.html" class="back-btn">← Înapoi</a>
+
+<div class="products-section">
+    <h1>Valentino</h1>
+    <div class="grid">
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/valentino_1.webp" alt="Born In Roma Gold Uomo"/>
+            </div>
+            <div class="name">VALENTINO Born In Roma The Gold Uomo</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">3270 MDL</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/valentino_2.jpg" alt="Green Stravaganza"/>
+            </div>
+            <div class="name">Valentino Born in Roma Green Stravaganza</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">3252 lei</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/valentino_5.jpg" alt="Donna Born In Roma"/>
+            </div>
+            <div class="name">Valentino Donna Born In Roma</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">3510 lei</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/valentino_6.webp" alt="Voce Viva Intensa"/>
+            </div>
+            <div class="name">VALENTINO Ladies Voce Viva Intensa</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">4565 MDL</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/valentino_4.webp" alt="Voce Viva"/>
+            </div>
+            <div class="name">VALENTINO Voce Viva</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">4155 MDL</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-wrap">
+                <img src="../Imagini/valentino_3.jpg" alt="Uomo Intense"/>
+            </div>
+            <div class="name">Valentino Born in Roma Uomo Intense</div>
+            <div class="volume">100ml</div>
+            <div class="footer">
+                <span class="price">3182 lei</span>
+                <button class="btn" onclick="adauga(this)">Adauga</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
